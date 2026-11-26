@@ -23,7 +23,7 @@ Want to run this project locally on your machine? Follow these steps:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/itsdguptacg/SurplusLink.git
+   git clone https://github.com/itsdguptaofficial/SurplusLink.git
    ```
 2. **Navigate to the project folder:**
    ```bash
